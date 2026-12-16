@@ -1,0 +1,23 @@
+Return Window
+Customers can return most products within 14 days of delivery. The 14 days start on the day the parcel is delivered, not the day the order was placed. The product must be unused, undamaged and in its original packaging with all accessories included.
+
+Items That Cannot Be Returned
+Opened software, gift vouchers, and personalized or engraved items cannot be returned. Earbuds and headphones can only be returned if the hygiene seal is still unbroken. Products that show signs of use, scratches or water damage will be rejected.
+
+How To Request A Return
+To start a return, email support@techmart.example with your order number and the reason for the return. Our team will reply within 1 working day with a return form and the address to send the parcel to. Please do not send the product before receiving this reply.
+
+Return Shipping Cost
+If the product is defective or we sent the wrong item, we pay for return shipping. If you are returning a working product because you changed your mind, the customer pays the return shipping cost.
+
+Refund Timeline
+Once we receive and inspect the returned item, the refund is processed within 7 working days. Inspection usually takes 1 to 2 working days. You will receive an email when the refund is approved.
+
+Refunds For Cash On Delivery Orders
+Orders paid by cash on delivery are refunded by bank transfer, JazzCash or Easypaisa. We will ask you for your account details by email. Refunds are never paid in cash.
+
+Damaged Or Wrong Items
+If your parcel arrives damaged or you receive the wrong item, contact support within 48 hours of delivery. Send clear photos of the parcel and the product. After the photos are verified, we will send a replacement or give a full refund, whichever you prefer.
+
+Exchanges
+Exchanges are possible for a different color or size of the same product, subject to stock. If the new product costs more, you pay the difference. If it costs less, the difference is refunded within 7 working days.

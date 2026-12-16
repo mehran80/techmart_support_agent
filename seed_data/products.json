@@ -1,0 +1,137 @@
+[
+  {
+    "id": "P101",
+    "name": "Nova A1 Smartphone",
+    "category": "smartphone",
+    "description": "Entry level smartphone, 4 GB RAM, 64 GB storage, PTA approved, charger in the box",
+    "price": 28000,
+    "stock": 6,
+    "warranty_months": 12
+  },
+  {
+    "id": "P102",
+    "name": "Nova M5 Smartphone",
+    "category": "smartphone",
+    "description": "Mid range smartphone, 8 GB RAM, 128 GB storage, PTA approved, charger in the box",
+    "price": 62000,
+    "stock": 4,
+    "warranty_months": 12
+  },
+  {
+    "id": "P103",
+    "name": "Nova X Pro Smartphone",
+    "category": "smartphone",
+    "description": "Flagship smartphone, 12 GB RAM, 256 GB storage, PTA approved, charger in the box",
+    "price": 185000,
+    "stock": 2,
+    "warranty_months": 12
+  },
+  {
+    "id": "P201",
+    "name": "Orion Basic Laptop",
+    "category": "laptop",
+    "description": "Laptop for study and office work, 8 GB RAM, 256 GB SSD, carry bag included",
+    "price": 68000,
+    "stock": 5,
+    "warranty_months": 12
+  },
+  {
+    "id": "P202",
+    "name": "Orion Pro Laptop",
+    "category": "laptop",
+    "description": "Laptop for programming and design, 16 GB RAM, 512 GB SSD, carry bag included",
+    "price": 135000,
+    "stock": 3,
+    "warranty_months": 12
+  },
+  {
+    "id": "P203",
+    "name": "Orion Gaming Laptop",
+    "category": "laptop",
+    "description": "Gaming laptop, 16 GB RAM, 1 TB SSD, dedicated graphics, carry bag included",
+    "price": 245000,
+    "stock": 1,
+    "warranty_months": 12
+  },
+  {
+    "id": "P301",
+    "name": "Zeta Tab 8 inch",
+    "category": "tablet",
+    "description": "8 inch tablet, WiFi only, 4 GB RAM, 64 GB storage",
+    "price": 32000,
+    "stock": 7,
+    "warranty_months": 12
+  },
+  {
+    "id": "P302",
+    "name": "Zeta Tab 12 inch Cellular",
+    "category": "tablet",
+    "description": "12 inch tablet with cellular connectivity, 8 GB RAM, 256 GB storage",
+    "price": 95000,
+    "stock": 2,
+    "warranty_months": 12
+  },
+  {
+    "id": "P401",
+    "name": "Wireless Earbuds Air",
+    "category": "earbuds",
+    "description": "Wireless earbuds with charging case. Opened earbuds cannot be returned unless defective",
+    "price": 9500,
+    "stock": 0,
+    "warranty_months": 12
+  },
+  {
+    "id": "P402",
+    "name": "Noise Cancelling Headphones",
+    "category": "headphones",
+    "description": "Wireless over-ear headphones with active noise cancelling",
+    "price": 22000,
+    "stock": 4,
+    "warranty_months": 12
+  },
+  {
+    "id": "P403",
+    "name": "Wired Headphones Basic",
+    "category": "headphones",
+    "description": "Wired headphones with 3.5 mm jack",
+    "price": 1800,
+    "stock": 25,
+    "warranty_months": 12
+  },
+  {
+    "id": "P501",
+    "name": "Smartwatch Fit",
+    "category": "smartwatch",
+    "description": "Tracks steps, heart rate and sleep. Works with Android and iPhone. Battery lasts up to 7 days",
+    "price": 7500,
+    "stock": 10,
+    "warranty_months": 12
+  },
+  {
+    "id": "P601",
+    "name": "Power Bank 10000mAh",
+    "category": "accessory",
+    "description": "10000 mAh power bank with two USB ports",
+    "price": 3500,
+    "stock": 15,
+    "warranty_months": 12
+  },
+  {
+    "id": "P602",
+    "name": "Phone Case",
+    "category": "accessory",
+    "description": "Protective phone case. No warranty on phone cases",
+    "price": 800,
+    "stock": 40,
+    "warranty_months": 0
+  },
+  {
+    "id": "P603",
+    "name": "Fast Charger 20W",
+    "category": "accessory",
+    "description": "20W fast charger with USB-C cable",
+    "price": 1500,
+    "stock": 20,
+    "warranty_months": 12
+  }
+]

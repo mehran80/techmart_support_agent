@@ -1,0 +1,30 @@
+# --- Secrets (kabhi upload na hon) ---
+.env
+.streamlit/secrets.toml
+
+# --- Python virtual environment ---
+.venv/
+venv/
+
+# --- Python ki apni banayi hui files ---
+__pycache__/
+*.pyc
+
+# --- Vector database (embeddings) — har machine par dobara ban jata hai ---
+chroma_db/
+chroma/
+*.sqlite3
+
+# --- Chalte waqt badalne wali data files (asal copies seed_data/ mein hain) ---
+/products.json
+/orders.json
+/tickets.json
+
+# --- Eval ke nataij ---
+eval_results.json
+
+# --- Editor / system files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

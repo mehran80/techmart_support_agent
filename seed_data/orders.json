@@ -1,0 +1,80 @@
+{
+  "1001": {
+    "customer_name": "Ali Khan",
+    "phone_last4": "4567",
+    "product_id": "P101",
+    "quantity": 1,
+    "subtotal": 28000,
+    "shipping_fee": 0,
+    "total": 28000,
+    "city": "Lahore",
+    "status": "shipped",
+    "placed_on": "2026-12-07",
+    "eta_days": 2
+  },
+  "1002": {
+    "customer_name": "Sara Ahmed",
+    "phone_last4": "8821",
+    "product_id": "P202",
+    "quantity": 1,
+    "subtotal": 135000,
+    "shipping_fee": 0,
+    "total": 135000,
+    "city": "Karachi",
+    "status": "processing",
+    "placed_on": "2026-12-09",
+    "eta_days": 5
+  },
+  "1003": {
+    "customer_name": "Usman Raza",
+    "phone_last4": "3390",
+    "product_id": "P401",
+    "quantity": 2,
+    "subtotal": 19000,
+    "shipping_fee": 0,
+    "total": 19000,
+    "city": "Islamabad",
+    "status": "delivered",
+    "placed_on": "2026-11-28",
+    "eta_days": 0
+  },
+  "1004": {
+    "customer_name": "Hina Malik",
+    "phone_last4": "7712",
+    "product_id": "P301",
+    "quantity": 1,
+    "subtotal": 32000,
+    "shipping_fee": 0,
+    "total": 32000,
+    "city": "Peshawar",
+    "status": "shipped",
+    "placed_on": "2026-12-05",
+    "eta_days": 3
+  },
+  "1005": {
+    "customer_name": "Bilal Ahmed",
+    "phone_last4": "1045",
+    "product_id": "P602",
+    "quantity": 3,
+    "subtotal": 2400,
+    "shipping_fee": 250,
+    "total": 2650,
+    "city": "Multan",
+    "status": "processing",
+    "placed_on": "2026-12-10",
+    "eta_days": 6
+  },
+  "1006": {
+    "customer_name": "Ayesha Noor",
+    "phone_last4": "9034",
+    "product_id": "P501",
+    "quantity": 1,
+    "subtotal": 7500,
+    "shipping_fee": 0,
+    "total": 7500,
+    "city": "Lahore",
+    "status": "cancelled",
+    "placed_on": "2026-12-03",
+    "eta_days": 0
+  }
+}
