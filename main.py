@@ -33,6 +33,10 @@ Rules:
 
 
 def setup():
+    if not os.path.exists("products.json"):
+        from eval_agent import reset_data
+        reset_data()
+        
     load_dotenv()
     embedding_model = "gemini-embedding-2"
 
